@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+firebase_key.json
+*.log
+.DS_Store
